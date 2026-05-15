@@ -1,0 +1,6 @@
+gradio
+torch
+transformers
+langgraph
+langchain-huggingface
+accelerate

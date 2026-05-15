@@ -1,0 +1,13 @@
+numpy
+pillow
+torch>=2.8.0
+triton>=3.4.0
+unsloth_zoo>=2026.4.6
+transformers
+torchcodec
+timm
+torchvision
+bitsandbytes
+unsloth
+langchain-huggingface
+langgraph
